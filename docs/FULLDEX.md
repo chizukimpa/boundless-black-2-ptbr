@@ -50,13 +50,13 @@ O script:
 
 ### Opção B — patch xdelta
 
-Aplique `patch/Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta` sobre a ROM PT-BR (`D617441D`):
+Aplique `patch/Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta` sobre a ROM PT-BR (`D2B712FD`):
 
 ```bash
 xdelta3 -d -s "Boundless Black 2 v1.0.9 PT-BR.nds" "Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta" "Boundless Black 2 v1.0.9 PT-BR FullDex.nds"
 ```
 
-Resultado: ROM com header `IREO`, CRC32 `655AA74B`.
+Resultado: ROM com header `IREO`, CRC32 `61FAF1AB`.
 
 ## 2. Por que o save de 1 MB não funciona
 
@@ -112,8 +112,8 @@ Se você já tinha aberto um novo jogo antes de aplicar o patch e ainda não sal
 
 ## 3. Passo a passo completo
 
-1. Aplique o patch de tradução na ROM do Boundless v1.0.9 (`362B6CC1`) → ROM PT-BR (`D617441D`).
-2. Se for jogar no FullDex, aplique o patch de header (ou rode o script com `--rom`) → ROM com header `IREO` (`655AA74B`).
+1. Aplique o patch de tradução na ROM do Boundless v1.0.9 (`362B6CC1`) → ROM PT-BR (`D2B712FD`).
+2. Se for jogar no FullDex, aplique o patch de header (ou rode o script com `--rom`) → ROM com header `IREO` (`61FAF1AB`).
 3. Feche o FullDex.
 4. Rode o script com `--exe` para a entrada `IREO` usar 1 MB.
 5. Coloque a ROM na pasta de ROMs do FullDex e abra o jogo.
@@ -183,6 +183,6 @@ Save:
 
 | Item | CRC32 | SHA256 |
 |---|---|---|
-| ROM PT-BR (header `IMWE`) | `D617441D` | `e4c655d455beeb2726b6bd4c108004e3208d7342000c5d845bb9d29bff030a53` |
-| ROM PT-BR + header FullDex (`IREO`) | `655AA74B` | `c850bd81ee6c409019dfa2c399f025ca9241675b1658fab707c95a87f22e849c` |
-| Patch FullDex (xdelta) | `E2427A1C` | `d6e355b815fc4fbe9b466953494eebae23dd854bb1a6334d9c5b87cef595b63f` |
+| ROM PT-BR (header `IMWE`) | `D2B712FD` | `a4839c7b71c3cd126bb22979926c5314e27d9d6075e4009ada2ef660efd8af4b` |
+| ROM PT-BR + header FullDex (`IREO`) | `61FAF1AB` | `6d7c72f5e1245d27a049bc944a890660412aadce2a8d1ec2d91c25bdec2314a6` |
+| Patch FullDex (xdelta) | `C599B8DC` | `1bcf3bdb001866a7292617008e4d8089502493fc036e58b30b6d1c9c9f514f6b` |

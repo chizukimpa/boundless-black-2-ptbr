@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.0.2 — 2026-12-05
+
+Correções de texto. Nenhuma outra parte da tradução mudou.
+
+### Correções
+
+- Menu/resumo do Pokémon: `ARTIGO` → `ITEM` (e `Artigo` → `Item`) em 6 entradas de UI (`sys 13/102`, `121/39`, `165/67`, `178/120`, `415/79`, `179/4`).
+- Mensagens de batalha: os 1.656 textos de “usou [golpe]” de `sys 16` agora usam o nome do golpe em inglês, igual ao menu. As 21 entradas que já eram iguais (Surf, Clamp, Magnitude, Twister, Embargo, Avalanche, Wide Guard, Inferno) ficaram como estavam.
+- Descrições de golpes continuam em português.
+
+### Checksums
+
+| Item | CRC32 | SHA256 |
+|---|---|---|
+| ROM PT-BR (`IMWE`) | `D2B712FD` | `a4839c7b71c3cd126bb22979926c5314e27d9d6075e4009ada2ef660efd8af4b` |
+| ROM PT-BR + header FullDex (`IREO`) | `61FAF1AB` | `6d7c72f5e1245d27a049bc944a890660412aadce2a8d1ec2d91c25bdec2314a6` |
+| Patch de tradução | `37A13EED` | `60a10eb0ef692d8f802d6a2e701cb6dc3697fd5815da8f51213ffaefaf0595e7` |
+| Patch FullDex | `C599B8DC` | `1bcf3bdb001866a7292617008e4d8089502493fc036e58b30b6d1c9c9f514f6b` |
+
 ## v1.0.1 — 2026-12-05
 
 Compatibilidade com o **Pokémon FullDex 1.8.0**. Nenhum texto da tradução mudou.

@@ -32,8 +32,18 @@ pip install -r requirements.txt
 6. `audit_cache.py` — audita placeholders e vazamentos.
 7. `fix_cache.py` — corrige placeholders que o Google alterou.
 8. `assemble.py` — monta as entradas finais (PT-BR, nomes, descrições, reflow).
-9. `make_all_names_en.py` — aplica a escolha final (golpes/itens/habilidades em inglês) e gera a ROM.
-10. `validate_raw.py` / `compare_roms.py` — valida comandos e contagem de entradas.
+9. `fix_text_issues.py` — corrige o rótulo ITEM/ARTIGO e os nomes de golpes nas mensagens de batalha (v1.0.2).
+10. `make_all_names_en.py` — aplica a escolha final (golpes/itens/habilidades em inglês) e gera a ROM.
+11. `validate_raw.py` / `compare_roms.py` — valida comandos e contagem de entradas.
+
+### Correções de texto (v1.0.2)
+
+```bash
+python tools/fix_text_issues.py --plan work/plan.jsonl \
+    --final work/final_entries.jsonl --out work/final_entries_fixed.jsonl
+```
+
+O `make_all_names_en.py` deve usar `final_entries_fixed.jsonl` no lugar de `final_entries.jsonl`.
 
 ## FullDex
 

@@ -80,6 +80,7 @@ Sem acrescentar o terminador, o decoder do jogo lê a string errada e nomes de t
 | Proteger nomes próprios | `tools/noun_protect.py` |
 | Dicionários de nomes (golpes, itens, habilidades, locais, UI) | `tools/names.py`, `tools/manual_*.py` |
 | Montar as entradas finais | `tools/assemble.py` |
+| Corrigir ITEM/ARTIGO e nomes de golpes na batalha | `tools/fix_text_issues.py` |
 | Gerar a ROM e o patch | `tools/build_variant.py`, `tools/make_all_names_en.py` |
 
 ## 6. Números do projeto
