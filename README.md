@@ -116,6 +116,20 @@ xdelta3 -d -s "Boundless Black 2 v1.0.9.nds" "Boundless Black 2 v1.0.9 PT-BR.xde
 - **Não testado:** flashcarts e hardware real.
 - Não altera saves existentes; o patch só troca os bancos de texto.
 
+## Teste da cadeia completa
+
+A cadeia foi executada do zero com `xdelta3`:
+
+| Etapa | Arquivo | CRC32 |
+|---|---|---|
+| 1. Black 2 (USA) limpa | ROM original usada no teste | `D4427FD1` |
+| 2. + patch oficial Boundless v1.0.9 | Boundless Black 2 v1.0.9 (idêntica à ROM do hack) | `362B6CC1` |
+| 3. + patch de tradução PT-BR | Boundless Black 2 v1.0.9 PT-BR | `D617441D` |
+
+Cada etapa produziu um arquivo **byte a byte idêntico** ao esperado. A ROM final da cadeia foi testada no **BizHawk (core melonDS)** e bootou normalmente, com menus e diálogos em português.
+
+> Aplicar o patch de tradução direto na Black 2 original não funciona. Ele precisa da ROM intermediária do Boundless.
+
 ## Como foi feito
 
 O jogo usa os bancos de mensagem do Gen 5 em `a/0/0/2` (sistema) e `a/0/0/3` (jogo), com texto em UTF-16, ofuscação XOR com chave rotativa e compressão opcional (`0xF100`).
