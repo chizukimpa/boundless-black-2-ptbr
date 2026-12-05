@@ -1,0 +1,4 @@
+ndspy>=4.2.0
+requests>=2.31.0
+deep-translator>=1.11.0
+pyahocorasick>=2.1.0

@@ -1,0 +1,18 @@
+# ROMs e arquivos de emulador
+*.nds
+*.sav
+*.dsv
+*.state
+*.ss0
+*.ss1
+
+# Build/cache
+work/
+out/
+__pycache__/
+*.pyc
+*.zip
+
+# Sistema
+Thumbs.db
+desktop.ini

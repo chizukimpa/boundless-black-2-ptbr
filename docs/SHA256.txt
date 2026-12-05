@@ -1,0 +1,12 @@
+﻿ROM de origem (Boundless Black 2 v1.0.9)
+  CRC32  362B6CC1
+
+ROM final (Boundless Black 2 v1.0.9 PT-BR.nds)
+  CRC32  D617441D
+  SHA256 e4c655d455beeb2726b6bd4c108004e3208d7342000c5d845bb9d29bff030a53
+  Tamanho 536870912
+
+Patch (Boundless Black 2 v1.0.9 PT-BR.xdelta)
+  CRC32  1A4BA43E
+  SHA256 0225b28f6adec6947e0b7835aaa4c58f5c353f33178d0ef9b99940d2c2fef85c
+  Tamanho 6347030

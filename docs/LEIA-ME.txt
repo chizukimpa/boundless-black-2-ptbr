@@ -1,0 +1,101 @@
+# Pokémon Boundless Black 2 v1.0.9 — Tradução PT-BR
+
+Patch de tradução para o hack ROM **Pokémon Boundless Black 2 v1.0.9** (base Pokémon Black 2 USA).
+
+## ⚠️ Ordem dos patches (importante)
+
+A tradução **não** é aplicada na Black 2 original. A ordem é esta:
+
+1. Tenha uma ROM limpa de **Pokémon Black 2 (USA)**.
+2. Vá ao site oficial do hack: **https://magickappy.github.io/boundless-black-2/** → **Download**.
+3. Aplique o **patch oficial do Boundless v1.0.9** (`boundless-black-2-v1.0.9.xdelta`) na ROM limpa. O resultado é a **Boundless Black 2 v1.0.9** (CRC32 `362B6CC1`).
+4. **Só depois** aplique o patch de tradução `Boundless Black 2 v1.0.9 PT-BR.xdelta` sobre a ROM do hack.
+
+Fluxo:
+
+```text
+Pokémon Black 2 (USA) limpa
+        │
+        │  patch oficial do Boundless v1.0.9
+        ▼
+Boundless Black 2 v1.0.9  (CRC32 362B6CC1)
+        │
+        │  patch de tradução PT-BR
+        ▼
+Boundless Black 2 v1.0.9 PT-BR
+```
+
+> Aplicar a tradução direto na Black 2 original não funciona. Ela depende dos arquivos de texto da ROM já patcheada do Boundless.
+
+## Escolhas desta versão
+
+- **Nomes de golpes em inglês** (Pound, Karate Chop, Thunderbolt...).
+- **Nomes de itens e Poké Bolas em inglês** (Master Ball, Ultra Ball, Potion...) — tudo o que aparece na mochila.
+- **Nomes de habilidades em inglês** (Overgrow, Blaze, Sturdy, Protean...).
+- **Todas as descrições em português**: Pokédex, itens, TM/HM, golpes e habilidades.
+- Diálogos, menus, naturezas, tipos, localizações e insígnias em **português**.
+- Base humana: tradução PT-BR do Zambrakas (2015). Conteúdo novo traduzido/adaptado por cima.
+
+## O que foi traduzido
+
+- Todo o texto do jogo base que a tradução do Zambrakas cobria.
+- O conteúdo novo do hack: história de Johto, novos Pokémon, habilidades, itens, PWT, DexNav, seguidores, insígnias etc.
+- Menus, **descrições**, naturezas, tipos, localizações, classes de treinador e diálogos.
+- No total, **95.139 entradas de texto**; cerca de **37 mil trechos únicos** foram traduzidos/adaptados para completar o que a tradução antiga não cobria.
+- Duas falas do evento do “monstro humanoide” foram traduzidas manualmente.
+
+## O que ainda está em inglês
+
+- **Nomes de golpes, itens/Poké Bolas e habilidades** (por escolha).
+- **Nomes próprios**: Pokémon (Bulbasaur, Chikorita...), treinadores (Elena, Cheren...), formas em maiúsculas etc.
+- Bancos de **outros idiomas** (japonês, coreano, francês, alemão, italiano, espanhol) e textos de debug, que não aparecem no jogo normal.
+- Nenhum diálogo usável em inglês. As únicas 5 linhas restantes estão no banco duplicado de Pokédex em inglês (`sys 444`), que o jogo normal não usa.
+- O relatório completo está em `RELATORIO-INGLES.txt`.
+
+## Requisitos
+
+- ROM de origem: **Boundless Black 2 v1.0.9** (a ROM do hack já patcheada), **não** a Black 2 original.
+- CRC32 esperado da ROM de origem: `362B6CC1`.
+- Aplicador: Delta Patcher, RomPatcher.js ou xdelta3.
+- Emulador recomendado: **melonDS**. Também testado no BizHawk (core melonDS).
+
+## Como aplicar
+
+### Delta Patcher
+1. Abra o Delta Patcher.
+2. Em *Original file*, selecione `Boundless Black 2 v1.0.9.nds`.
+3. Em *XDelta patch*, selecione `Boundless Black 2 v1.0.9 PT-BR.xdelta`.
+4. Clique em *Apply patch*.
+
+### RomPatcher.js
+1. Abra o RomPatcher.js.
+2. Selecione a ROM e o patch `.xdelta`.
+3. Aplique e baixe a ROM traduzida.
+
+### Linha de comando
+```bash
+xdelta3 -d -s "Boundless Black 2 v1.0.9.nds" "Boundless Black 2 v1.0.9 PT-BR.xdelta" "Boundless Black 2 v1.0.9 PT-BR.nds"
+```
+
+## Créditos
+
+- **Hack:** magickappy e equipe de Boundless Black 2.
+- **Tradução base PT-BR:** Zambrakas (2015).
+- **Tradução do conteúdo novo, adaptação e montagem:** projeto Boundless Black 2 PT-BR.
+- **Ferramentas:** ndspy, xdelta3, Google Translate (para o conteúdo novo).
+
+## Observações
+
+- O conteúdo novo foi traduzido automaticamente e revisado por amostragem; podem existir frases literais ou pequenos erros de concordância.
+- A tradução base do Zambrakas é de 2015 e mistura português europeu e brasileiro; foi mantida para preservar o trabalho humano original.
+- Se encontrar um texto cortado, sem sentido ou ainda em inglês, anote o local (cidade/NPC) e o texto para corrigirmos.
+
+## Checksums
+
+- ROM de origem (Boundless Black 2 v1.0.9): `CRC32 362B6CC1`
+- ROM final: `CRC32 D617441D`
+- ROM final: `SHA256 e4c655d455beeb2726b6bd4c108004e3208d7342000c5d845bb9d29bff030a53`
+- Patch xdelta: `CRC32 1A4BA43E`
+- Patch xdelta: `SHA256 0225b28f6adec6947e0b7835aaa4c58f5c353f33178d0ef9b99940d2c2fef85c`
+
+Bom jogo!

@@ -1,0 +1,77 @@
+Relatório do que ainda está em inglês (nomes de golpes, itens e habilidades em inglês).
+
+Esperado / por escolha:
+  - sys 403: nomes de golpes (mantidos em inglês a pedido)
+  - sys 64 / 481 / 482: nomes de itens e Poké Bolas (mantidos em inglês a pedido)
+  - sys 374: nomes de habilidades (mantidos em inglês a pedido)
+  - sys 90 / 382 / 486: nomes de Pokémon e treinadores (nomes próprios)
+  - bancos de outros idiomas (japonês, coreano, francês, alemão etc.)
+
+Descrições: todas em português (Pokédex, itens, TM/HM, golpes e habilidades).
+
+Bancos ainda iguais ao inglês (>= 20 entradas):
+  sys 366: 2241 entradas
+  sys 382: 1164 entradas
+  sys 90: 1021 entradas
+  sys 493: 650 entradas
+  sys 64: 577 entradas
+  sys 482: 577 entradas
+  sys 403: 497 entradas
+  sys 452: 496 entradas
+  sys 491: 496 entradas
+  sys 494: 496 entradas
+  sys 462: 494 entradas
+  sys 492: 494 entradas
+  sys 469: 493 entradas
+  sys 490: 493 entradas
+  sys 458: 492 entradas
+  sys 461: 492 entradas
+  sys 463: 492 entradas
+  sys 460: 433 entradas
+  sys 53: 421 entradas
+  sys 486: 419 entradas
+  sys 459: 381 entradas
+  sys 313: 357 entradas
+  sys 467: 325 entradas
+  sys 481: 307 entradas
+  sys 374: 210 entradas
+  sys 15: 206 entradas
+  sys 409: 168 entradas
+  sys 180: 123 entradas
+  sys 131: 73 entradas
+  game 609: 71 entradas
+  sys 125: 62 entradas
+  sys 37: 61 entradas
+  sys 383: 49 entradas
+  sys 436: 45 entradas
+  sys 115: 44 entradas
+  sys 438: 44 entradas
+  sys 431: 41 entradas
+  sys 97: 39 entradas
+  sys 128: 37 entradas
+  sys 114: 35 entradas
+  sys 119: 35 entradas
+  sys 124: 33 entradas
+  sys 116: 31 entradas
+  sys 130: 30 entradas
+  sys 415: 30 entradas
+  sys 113: 28 entradas
+  sys 423: 28 entradas
+  sys 13: 27 entradas
+  sys 132: 27 entradas
+  sys 485: 27 entradas
+  sys 120: 26 entradas
+  game 310: 25 entradas
+  sys 368: 25 entradas
+  sys 437: 24 entradas
+  sys 123: 22 entradas
+  sys 479: 21 entradas
+  sys 98: 20 entradas
+  sys 135: 20 entradas
+
+Frases ainda em inglês fora do esperado: 5
+  sys 444/384: It lives in the ozone layer far above theclouds and cannot be seen from theground.
+  sys 444/385: It is said to have the ability to grant anywish for just one week every thousandyears.
+  sys 444/391: It skillfully controls the intensity of the fireon its tail to keep its foes at an idealdistance.
+  sys 444/395: If anyone were to hurt its pride, it wouldslash them with wings that can cleavethrough an ice floe.
+  sys 444/409: If two were to smash their headstogether, their foot-thick skulls wouldkeep them from fainting.
