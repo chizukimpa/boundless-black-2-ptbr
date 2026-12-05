@@ -2,6 +2,17 @@
 
 Primeira versão da tradução de **Pokémon Boundless Black 2 v1.0.9** para português do Brasil.
 
+## ⚠️ Ordem dos patches
+
+A tradução **não** é aplicada na Black 2 original. A ordem é:
+
+1. ROM limpa de **Pokémon Black 2 (USA)**.
+2. Site oficial do hack: <https://magickappy.github.io/boundless-black-2/> → **Download**.
+3. Aplique o **patch oficial do Boundless v1.0.9** na ROM limpa → **Boundless Black 2 v1.0.9** (CRC32 `362B6CC1`).
+4. **Só depois** aplique o patch de tradução `Boundless Black 2 v1.0.9 PT-BR.xdelta`.
+
+> Aplicar a tradução direto na Black 2 original não funciona.
+
 ## Destaques
 
 - **95.139 entradas de texto** no total.
