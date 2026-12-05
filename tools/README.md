@@ -35,6 +35,21 @@ pip install -r requirements.txt
 9. `make_all_names_en.py` — aplica a escolha final (golpes/itens/habilidades em inglês) e gera a ROM.
 10. `validate_raw.py` / `compare_roms.py` — valida comandos e contagem de entradas.
 
+## FullDex
+
+`fulldex_fix.py` não faz parte do pipeline de tradução. É um utilitário opcional para jogar no **Pokémon FullDex 1.8.0**:
+
+- `--rom`: troca o game code `IMWE` → `IREO` e recalcula o CRC do header;
+- `--exe`: troca a entrada `IREO` da tabela do FullDex de 512 KB para 1 MB (save do celular);
+- `--check`: só verifica, sem alterar.
+
+```bash
+python tools/fulldex_fix.py --rom "Boundless Black 2 v1.0.9 PT-BR.nds" --check
+python tools/fulldex_fix.py --exe "Pokemon Fulldex.exe"
+```
+
+Detalhes: [`docs/FULLDEX.md`](../docs/FULLDEX.md).
+
 ## Observações
 
 - A tradução em lote usa endpoints gratuitos do Google Translate; pode haver limite de requisições.

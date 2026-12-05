@@ -71,6 +71,7 @@ O relatório completo está em [`docs/RELATORIO-INGLES.txt`](docs/RELATORIO-INGL
 ## Download
 
 - **Patch:** [`patch/Boundless Black 2 v1.0.9 PT-BR.xdelta`](patch/Boundless%20Black%202%20v1.0.9%20PT-BR.xdelta) (6,35 MB)
+- **Patch FullDex (opcional):** [`patch/Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta`](patch/Boundless%20Black%202%20v1.0.9%20PT-BR%20FullDex.xdelta) (2 KB)
 - **Checksums:** [`docs/SHA256.txt`](docs/SHA256.txt)
 
 ### Checksums
@@ -78,8 +79,10 @@ O relatório completo está em [`docs/RELATORIO-INGLES.txt`](docs/RELATORIO-INGL
 | Item | CRC32 | SHA256 |
 |---|---|---|
 | ROM de origem (Boundless v1.0.9) | `362B6CC1` | — |
-| ROM final PT-BR | `D617441D` | `e4c655d455beeb2726b6bd4c108004e3208d7342000c5d845bb9d29bff030a53` |
+| ROM final PT-BR (`IMWE`) | `D617441D` | `e4c655d455beeb2726b6bd4c108004e3208d7342000c5d845bb9d29bff030a53` |
 | Patch xdelta | `1A4BA43E` | `0225b28f6adec6947e0b7835aaa4c58f5c353f33178d0ef9b99940d2c2fef85c` |
+| ROM PT-BR + header FullDex (`IREO`) | `655AA74B` | `c850bd81ee6c409019dfa2c399f025ca9241675b1658fab707c95a87f22e849c` |
+| Patch FullDex | `E2427A1C` | `d6e355b815fc4fbe9b466953494eebae23dd854bb1a6334d9c5b87cef595b63f` |
 
 ## Como aplicar
 
@@ -113,8 +116,19 @@ xdelta3 -d -s "Boundless Black 2 v1.0.9.nds" "Boundless Black 2 v1.0.9 PT-BR.xde
 - **ROM de entrada da tradução:** Boundless Black 2 v1.0.9 (CRC32 `362B6CC1`), obtida aplicando o **patch oficial do Boundless** na Black 2 (USA) limpa.
 - **Não funciona na Black 2 original.** O patch de tradução depende dos arquivos de texto da ROM já patcheada do hack.
 - **Emuladores testados:** melonDS e BizHawk (core melonDS).
+- **FullDex 1.8.0:** funciona com o patch de header + patch do executável descritos em [`docs/FULLDEX.md`](docs/FULLDEX.md).
 - **Não testado:** flashcarts e hardware real.
 - Não altera saves existentes; o patch só troca os bancos de texto.
+
+## Pokémon FullDex (opcional)
+
+O FullDex identifica o jogo pelo *game code*. O hack usa `IMWE`, que o FullDex não conhece, então a ROM aparece como não jogável. Para jogar no FullDex:
+
+1. Aplique `patch/Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta` sobre a ROM PT-BR (`D617441D`) → ROM com header `IREO` (`655AA74B`).
+2. Feche o FullDex e rode `python tools/fulldex_fix.py --exe "Pokemon Fulldex.exe"` para a entrada `IREO` usar save de 1 MB (necessário para saves criados no celular).
+3. Se aparecer **This Save Has A Problem**, clique em **Play Anyway**. Com o patch, o jogo carrega e salva o save de 1 MB normalmente; o aviso é cosmético.
+
+Detalhes, verificação e como reverter: [`docs/FULLDEX.md`](docs/FULLDEX.md).
 
 ## Teste da cadeia completa
 
@@ -124,9 +138,10 @@ A cadeia foi executada do zero com `xdelta3`:
 |---|---|---|
 | 1. Black 2 (USA) limpa | ROM original usada no teste | `D4427FD1` |
 | 2. + patch oficial Boundless v1.0.9 | Boundless Black 2 v1.0.9 (idêntica à ROM do hack) | `362B6CC1` |
-| 3. + patch de tradução PT-BR | Boundless Black 2 v1.0.9 PT-BR | `D617441D` |
+| 3. + patch de tradução PT-BR | Boundless Black 2 v1.0.9 PT-BR (`IMWE`) | `D617441D` |
+| 4. + patch FullDex (opcional) | Boundless Black 2 v1.0.9 PT-BR com header `IREO` | `655AA74B` |
 
-Cada etapa produziu um arquivo **byte a byte idêntico** ao esperado. A ROM final da cadeia foi testada no **BizHawk (core melonDS)** e bootou normalmente, com menus e diálogos em português.
+Cada etapa produziu um arquivo **byte a byte idêntico** ao esperado. A ROM final da cadeia foi testada no **BizHawk (core melonDS)** e bootou normalmente, com menus e diálogos em português. A etapa 4 é opcional, só troca o header e foi validada no **FullDex 1.8.0**.
 
 > Aplicar o patch de tradução direto na Black 2 original não funciona. Ele precisa da ROM intermediária do Boundless.
 

@@ -77,6 +77,16 @@ Boundless Black 2 v1.0.9 PT-BR
 xdelta3 -d -s "Boundless Black 2 v1.0.9.nds" "Boundless Black 2 v1.0.9 PT-BR.xdelta" "Boundless Black 2 v1.0.9 PT-BR.nds"
 ```
 
+## Pokémon FullDex (opcional)
+
+O FullDex identifica o jogo pelo *game code*. O hack usa `IMWE`, que o FullDex não conhece. Para jogar no FullDex 1.8.0:
+
+1. Aplique o patch `Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta` sobre a ROM PT-BR (CRC32 `D617441D`). Resultado: header `IREO`, CRC32 `655AA74B`.
+2. Feche o FullDex e rode `python tools/fulldex_fix.py --exe "Pokemon Fulldex.exe"` para a entrada `IREO` usar save de 1 MB (necessário para saves criados no celular).
+3. Se aparecer **This Save Has A Problem**, clique em **Play Anyway**. O aviso é cosmético; com o executável patcheado, o jogo carrega e salva o save de 1 MB normalmente.
+
+Detalhes, verificação e reversão: `FULLDEX.md`.
+
 ## Créditos
 
 - **Hack:** magickappy e equipe de Boundless Black 2.
@@ -97,5 +107,9 @@ xdelta3 -d -s "Boundless Black 2 v1.0.9.nds" "Boundless Black 2 v1.0.9 PT-BR.xde
 - ROM final: `SHA256 e4c655d455beeb2726b6bd4c108004e3208d7342000c5d845bb9d29bff030a53`
 - Patch xdelta: `CRC32 1A4BA43E`
 - Patch xdelta: `SHA256 0225b28f6adec6947e0b7835aaa4c58f5c353f33178d0ef9b99940d2c2fef85c`
+- ROM PT-BR + header FullDex (`IREO`): `CRC32 655AA74B`
+- ROM PT-BR + header FullDex (`IREO`): `SHA256 c850bd81ee6c409019dfa2c399f025ca9241675b1658fab707c95a87f22e849c`
+- Patch FullDex: `CRC32 E2427A1C`
+- Patch FullDex: `SHA256 d6e355b815fc4fbe9b466953494eebae23dd854bb1a6334d9c5b87cef595b63f`
 
 Bom jogo!

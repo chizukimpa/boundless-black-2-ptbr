@@ -10,3 +10,13 @@ Patch (Boundless Black 2 v1.0.9 PT-BR.xdelta)
   CRC32  1A4BA43E
   SHA256 0225b28f6adec6947e0b7835aaa4c58f5c353f33178d0ef9b99940d2c2fef85c
   Tamanho 6347030
+
+ROM PT-BR + header FullDex (IREO)
+  CRC32  655AA74B
+  SHA256 c850bd81ee6c409019dfa2c399f025ca9241675b1658fab707c95a87f22e849c
+  Tamanho 536870912
+
+Patch FullDex (Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta)
+  CRC32  E2427A1C
+  SHA256 d6e355b815fc4fbe9b466953494eebae23dd854bb1a6334d9c5b87cef595b63f
+  Tamanho 2016
