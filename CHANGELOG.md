@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.0.3 — 2026-12-05
+
+Ajustes de idioma e revisão PT-BR. Nenhuma outra parte da tradução mudou.
+
+### Correções
+
+- Menu do Pokémon: `MOVER RELEARRENTE` → `REAPRENDER`.
+- 600 entradas ajustadas: espanhol visível (`puede`, `hacer`, `ahora`, `trabajo`, `rango`, `Unión` etc.) e português europeu (`poderá`, `poderão`, `podes`, `equipa`, `utilizador`, `pastelaria`, `mercer`, `enquente`, `sondagens` etc.).
+- Xtransceiver/Videomisor, pesquisas do Centro de Estatística, descrições de golpes, categorias de Pokémon e diálogos de ginásio revisados.
+- Os bancos de texto de outros idiomas (espanhol, italiano, francês, alemão etc.), usados só quando o jogo está naquele idioma, permanecem como estavam.
+
+### Checksums
+
+| Item | CRC32 | SHA256 |
+|---|---|---|
+| ROM PT-BR (`IMWE`) | `B47D051F` | `46fdb337fdfb11c86b77a323aca683bafdd540bbe75e1ef953591d5b7d208dc6` |
+| ROM PT-BR + header FullDex (`IREO`) | `0730E649` | `44c6db3603827f72d9945c72230650cdc5b845237de0df6ab0d4526b0ff25a70` |
+| Patch de tradução | `06FBEAF6` | `05758d974f325348ad6862f5badea926b4251edca63ffb3512d3d8e58df55606` |
+| Patch FullDex | `F4545F26` | `dfeb5c8b8b00a32c213000e2d8ae2bfcd10a9094ddf51ad54136edf12064a4f3` |
+
 ## v1.0.2 — 2026-12-05
 
 Correções de texto. Nenhuma outra parte da tradução mudou.

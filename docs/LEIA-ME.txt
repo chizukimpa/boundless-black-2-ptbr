@@ -41,6 +41,11 @@ Boundless Black 2 v1.0.9 PT-BR
 - Menu/resumo do Pokémon: **ITEM** (não mais “ARTIGO”).
 - Mensagens de batalha “usou [golpe]”: nome do golpe em inglês, igual ao menu.
 
+## Correções v1.0.3
+
+- Menu do Pokémon: **REAPRENDER** (não mais “MOVER RELEARRENTE”).
+- 600 entradas revisadas: espanhol visível e português europeu (Xtransceiver, pesquisas, golpes, menus e categorias).
+
 ## O que foi traduzido
 
 - Todo o texto do jogo base que a tradução do Zambrakas cobria.
@@ -86,7 +91,7 @@ xdelta3 -d -s "Boundless Black 2 v1.0.9.nds" "Boundless Black 2 v1.0.9 PT-BR.xde
 
 O FullDex identifica o jogo pelo *game code*. O hack usa `IMWE`, que o FullDex não conhece. Para jogar no FullDex 1.8.0:
 
-1. Aplique o patch `Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta` sobre a ROM PT-BR (CRC32 `D2B712FD`). Resultado: header `IREO`, CRC32 `61FAF1AB`.
+1. Aplique o patch `Boundless Black 2 v1.0.9 PT-BR FullDex.xdelta` sobre a ROM PT-BR (CRC32 `B47D051F`). Resultado: header `IREO`, CRC32 `0730E649`.
 2. Feche o FullDex e rode `python tools/fulldex_fix.py --exe "Pokemon Fulldex.exe"` para a entrada `IREO` usar save de 1 MB (necessário para saves criados no celular).
 3. Se aparecer **This Save Has A Problem**, clique em **Play Anyway**. O aviso é cosmético; com o executável patcheado, o jogo carrega e salva o save de 1 MB normalmente.
 
@@ -108,13 +113,13 @@ Detalhes, verificação e reversão: `FULLDEX.md`.
 ## Checksums
 
 - ROM de origem (Boundless Black 2 v1.0.9): `CRC32 362B6CC1`
-- ROM final: `CRC32 D2B712FD`
-- ROM final: `SHA256 a4839c7b71c3cd126bb22979926c5314e27d9d6075e4009ada2ef660efd8af4b`
-- Patch xdelta: `CRC32 37A13EED`
-- Patch xdelta: `SHA256 60a10eb0ef692d8f802d6a2e701cb6dc3697fd5815da8f51213ffaefaf0595e7`
-- ROM PT-BR + header FullDex (`IREO`): `CRC32 61FAF1AB`
-- ROM PT-BR + header FullDex (`IREO`): `SHA256 6d7c72f5e1245d27a049bc944a890660412aadce2a8d1ec2d91c25bdec2314a6`
-- Patch FullDex: `CRC32 C599B8DC`
-- Patch FullDex: `SHA256 1bcf3bdb001866a7292617008e4d8089502493fc036e58b30b6d1c9c9f514f6b`
+- ROM final: `CRC32 B47D051F`
+- ROM final: `SHA256 46fdb337fdfb11c86b77a323aca683bafdd540bbe75e1ef953591d5b7d208dc6`
+- Patch xdelta: `CRC32 06FBEAF6`
+- Patch xdelta: `SHA256 05758d974f325348ad6862f5badea926b4251edca63ffb3512d3d8e58df55606`
+- ROM PT-BR + header FullDex (`IREO`): `CRC32 0730E649`
+- ROM PT-BR + header FullDex (`IREO`): `SHA256 44c6db3603827f72d9945c72230650cdc5b845237de0df6ab0d4526b0ff25a70`
+- Patch FullDex: `CRC32 F4545F26`
+- Patch FullDex: `SHA256 dfeb5c8b8b00a32c213000e2d8ae2bfcd10a9094ddf51ad54136edf12064a4f3`
 
 Bom jogo!

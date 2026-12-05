@@ -45,6 +45,15 @@ python tools/fix_text_issues.py --plan work/plan.jsonl \
 
 O `make_all_names_en.py` deve usar `final_entries_fixed.jsonl` no lugar de `final_entries.jsonl`.
 
+### Revisão de idioma (v1.0.3)
+
+```bash
+python tools/qa_language.py
+python tools/fix_text_issues_v3.py
+```
+
+`qa_language.py` lista os resquícios de espanhol e português europeu no `final_entries.jsonl`. `fix_text_issues_v3.py` aplica as correções da v1.0.3 (incluindo o rótulo `REAPRENDER`) e grava `final_entries_v3.jsonl`.
+
 ## FullDex
 
 `fulldex_fix.py` não faz parte do pipeline de tradução. É um utilitário opcional para jogar no **Pokémon FullDex 1.8.0**:
