@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.4 — 2026-12-05
+
+Correção de terminologia nas descrições.
+
+### Correções
+
+- `objetivo` → `alvo` nas descrições de golpes, itens e habilidades: **325 entradas** (`sys 402` 263, `sys 63` 57, `sys 375` 4, `sys 442` 1).
+- A palavra “objetivo” foi mantida nos diálogos/Pokédex em que significa meta/plano.
+
+### Checksums
+
+| Item | CRC32 | SHA256 |
+|---|---|---|
+| ROM PT-BR (`IMWE`) | `6DD670ED` | `16da7d8d286f4329be40ff9bbec82b6ed7f68f9316cc1e6462a8c6a5ffc9f508` |
+| ROM PT-BR + header FullDex (`IREO`) | `DE9B93BB` | `a13c53dca1213358629c50a4c676a88af9f4b8792f3ba13d0e0488f9ac3d3f14` |
+| Patch de tradução | `49C3F23B` | `734c97696443bbde3a12e621e32ae9545a6a2cc0a03d261cd4146dcefa734b07` |
+| Patch FullDex | `CAC3D999` | `6b0463592e741c1ef7b5f5c692fcc68a806a54e2472e0906fe673ce980cab53b` |
+
 ## v1.0.3 — 2026-12-05
 
 Ajustes de idioma e revisão PT-BR. Nenhuma outra parte da tradução mudou.
