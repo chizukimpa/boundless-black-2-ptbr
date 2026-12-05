@@ -167,7 +167,7 @@ Save:
 - O patch do executável é específico do FullDex; não altera a ROM nem o save.
 - O header `IREO` é o que faz o FullDex reconhecer o jogo. Se uma atualização do hack mudar o código de novo, repita o processo.
 - Se o FullDex for atualizado, o patch do executável pode ser perdido. Guarde o backup e reaplique (ou peça ao autor uma opção de save de 1 MB por jogo).
-- A tradução em si não muda: o patch `Boundless Black 2 v1.0.9 PT-BR.xdelta` continua sendo o mesmo da v1.0.0.
+- O patch de tradução é atualizado junto com as correções; use sempre o patch da release mais recente (v1.0.2 ou superior).
 
 ## 7. Sintomas e soluções rápidas
 
