@@ -62,6 +62,14 @@ python tools/fix_target_term.py
 
 Troca `objetivo` por `alvo` nas descrições de golpes, itens e habilidades, mantendo “objetivo” quando significa meta/plano.
 
+### Páginas em branco (v1.0.5)
+
+```bash
+python tools/fix_page_breaks.py
+```
+
+Remove as quebras duplicadas (`BE01` + `BE00`) e reflowa cada página para no máximo 2 linhas, preservando texto e comandos.
+
 ## FullDex
 
 `fulldex_fix.py` não faz parte do pipeline de tradução. É um utilitário opcional para jogar no **Pokémon FullDex 1.8.0**:

@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.0.5 — 2026-12-06
+
+Correção de páginas em branco nos diálogos.
+
+### Correções
+
+- NPC da Battle Company (`sys 381/2019`): fala não fica mais com página vazia; termina em “cumprir nossas cotas!”.
+- 4.538 diálogos com quebras duplicadas (`BE01` + `BE00`) foram reflowados para no máximo 2 linhas por página, preservando texto e comandos.
+- 1 entrada que começa com comando/variável foi mantida como estava.
+
+### Checksums
+
+| Item | CRC32 | SHA256 |
+|---|---|---|
+| ROM PT-BR (`IMWE`) | `C84F293E` | `5a923d1698a65cc9607f264c48319a7ab4d9fb30c7f6594e1068731c69134064` |
+| ROM PT-BR + header FullDex (`IREO`) | `7B02CA68` | `0509c090efeced4ce2f7dd7ee052a178c2ab5a647d8a734521a4aef11553b6bc` |
+| Patch de tradução | `77D6FB9E` | `48c23cc3ca7dcd3443ac6ed0c4ebf50546e5a3596dc6a6f3163cf8212ea0b612` |
+| Patch FullDex | `7A43D148` | `b02fb8dc472055343af543ee9529f6d9720f812cbfa0fe99e976ecc9f459fb34` |
+
 ## v1.0.4 — 2026-12-05
 
 Correção de terminologia nas descrições.
