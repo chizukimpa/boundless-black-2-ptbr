@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.6 — 2026-12-06
+
+Frases dos pedestres de Castelia City.
+
+### Castelia
+
+- 24 falas curtas de `game f209` (os “Ai!”, “Olá!”, “Desculpe.” etc.) trocadas por frases customizadas, incluindo “Tenho que jogar LoL”, “Jogo do Mengão já vai começar”, “Lucas Alves” e “O meme)”.
+- O banco é compartilhado por todos os pedestres; usei formas neutras (“Tô em cima da hora!”, “Tô na correria!”, “Perdi a hora!”) para não errar o gênero. Nenhum “(a)” aparece no jogo.
+
+### Checksums
+
+| Item | CRC32 | SHA256 |
+|---|---|---|
+| ROM PT-BR (`IMWE`) | `D1E5D2FA` | `16205979e8acd9ce58801b9fd51a90bb415016c8ffdc173035c5ffdfd927186e` |
+| ROM PT-BR + header FullDex (`IREO`) | `62A831AC` | `57bc8fb676fded84acc4d2ffb677ae8f208237319a7f90742f90c3f428649fc1` |
+| Patch de tradução | `34D45A3E` | `2d90db65af10ecbe757878c228a76eded610a6b033fbb63f8ea93a1427f88e92` |
+| Patch FullDex | `511B37DD` | `333c1485464489c4c497af9a05d59254a73a0f8c2fbce16c98c6bc17314b174c` |
+
 ## v1.0.5 — 2026-12-06
 
 Correção de páginas em branco nos diálogos.

@@ -18,8 +18,8 @@ Use sempre a versão **IMWE** da tradução para o RA. A versão **IREO** é só
 | Versão | CRC32 | MD5 | SHA1 |
 |---|---|---|---|
 | Boundless v1.0.9 (normal) | `362B6CC1` | `3fd775dc51bb707c5402ef481b4da4d6` | `991eeed0106c972e325f1da3c90b2760769712ff` |
-| Boundless PT-BR v1.0.5 (`IMWE`) | `C84F293E` | `86fcf6c0f402db6597eeb83b18ff8fc4` | `c77e0ff25bc707ab9b417b134d1741aae3e781aa` |
-| Boundless PT-BR FullDex (`IREO`) | `7B02CA68` | `55b458baf4769f3e37ad94f0660853db` | `ab8502b78bc720d63a754e1744f64023f530e958` |
+| Boundless PT-BR v1.0.6 (`IMWE`) | `D1E5D2FA` | `4ee7517f44adea50a98f4f6d1c5f4546` | `7acdab4b173f196f0acfdcae278fc6a1aa7e61f3` |
+| Boundless PT-BR FullDex (`IREO`) | `62A831AC` | `80434ea328397f5bfb34a0803a612343` | `bc1d7530a44ffe0c8bc79baafe6cff94e99f0fb8` |
 
 Tamanho das três: `536870912` bytes.
 
@@ -29,7 +29,7 @@ Tamanho das três: `536870912` bytes.
 2. **Peça o hash PT-BR no set do Boundless** (regra de translation patch). O pedido deve informar:
    - que é a tradução PT-BR do Boundless v1.0.9;
    - que o gameplay/memória é o mesmo do Boundless normal;
-   - o MD5 `86fcf6c0f402db6597eeb83b18ff8fc4` e o CRC32 `C84F293E`;
+   - o MD5 `4ee7517f44adea50a98f4f6d1c5f4546` e o CRC32 `D1E5D2FA`;
    - que a versão `IREO` do FullDex **não** deve ser usada no RA.
 3. **Se o set do Boundless ainda não existir**, o caminho é:
    - pedir a página do jogo (New Game Page Requests) com os dados abaixo;
@@ -47,7 +47,7 @@ Hack version: v1.0.9
 Hack site: https://magickappy.github.io/boundless-black-2/
 Hashes:
 - Normal: MD5 3fd775dc51bb707c5402ef481b4da4d6 (CRC32 362B6CC1)
-- PT-BR translation: MD5 86fcf6c0f402db6597eeb83b18ff8fc4 (CRC32 C84F293E)
+- PT-BR translation: MD5 4ee7517f44adea50a98f4f6d1c5f4546 (CRC32 D1E5D2FA)
 
 The PT-BR version is a text-only translation patch of the same hack.
 Please add its hash to the same set if the memory addresses match.

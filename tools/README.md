@@ -70,6 +70,14 @@ python tools/fix_page_breaks.py
 
 Remove as quebras duplicadas (`BE01` + `BE00`) e reflowa cada página para no máximo 2 linhas, preservando texto e comandos.
 
+### Frases dos pedestres (v1.0.6)
+
+```bash
+python tools/custom_castelia.py
+```
+
+Troca as 24 falas curtas dos pedestres de Castelia (`game f209`, entradas 34–57) pelas frases customizadas.
+
 ## FullDex
 
 `fulldex_fix.py` não faz parte do pipeline de tradução. É um utilitário opcional para jogar no **Pokémon FullDex 1.8.0**:
