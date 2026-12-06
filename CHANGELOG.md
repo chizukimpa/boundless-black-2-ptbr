@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.7 — 2026-12-06
+
+Segunda rodada de frases dos pedestres de Castelia.
+
+### Castelia
+
+- 24 falas atualizadas com referências de K-pop e memes: ILLIT (“You're under arrest...”), TWICE (“Fancy... you”), MEOVV (“Ddi-ro-ri”), NMIXX (“NMIXX, CHANGE UP!”), KiiiKiii (“Flip-flop, party's up”, “Pop off, pop off, flipsy, baby”, “KiiiKiii bring you magic”, “Candy pink magic hole flip phone”), “Ele vai roubar meu botijão...”, “Quero cagar...”, “Quero goonar...”, “Unabomber meu herói”, “Faz o L”, “Eles estão de olho em nós” etc.
+- “Lucas Alves O meme” ficou em uma linha só (coube). “Candy pink magic hole flip phone na eotteokae” não cabia; usei a versão curta.
+
+### Checksums
+
+| Item | CRC32 | SHA256 |
+|---|---|---|
+| ROM PT-BR (`IMWE`) | `99CDDCB4` | `3555a4dd27bcd4ddcd94f6ab9261c8d1d4d534e501d741de05a1cf3ad5d3a413` |
+| ROM PT-BR + header FullDex (`IREO`) | `2A803FE2` | `a333a1abb7edab1050ea8243bfc58b0b0ecd66c10df368781756a394b45574b2` |
+| Patch de tradução | `BD12FB25` | `125f65de081ab18c8c5e9ea08a98af7f79e17194f42e72d35ebd6b9d9c39384a` |
+| Patch FullDex | `A9B048C0` | `1051572720d0350220326ebc0a911c45b60f8dc5cdaa9e6ac8f0e689d22685ed` |
+
 ## v1.0.6 — 2026-12-06
 
 Frases dos pedestres de Castelia City.

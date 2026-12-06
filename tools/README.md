@@ -78,6 +78,14 @@ python tools/custom_castelia.py
 
 Troca as 24 falas curtas dos pedestres de Castelia (`game f209`, entradas 34–57) pelas frases customizadas.
 
+### Frases dos pedestres v2 (v1.0.7)
+
+```bash
+python tools/custom_castelia_v2.py
+```
+
+Segunda rodada: referências de K-pop e memes nas mesmas 24 entradas.
+
 ## FullDex
 
 `fulldex_fix.py` não faz parte do pipeline de tradução. É um utilitário opcional para jogar no **Pokémon FullDex 1.8.0**:
